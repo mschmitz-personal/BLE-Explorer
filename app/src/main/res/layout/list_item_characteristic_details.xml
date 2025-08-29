@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="8dp">
+
+    <!-- show on the left the name and UUID below -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_gravity="start"
+        >
+
+        <TextView
+            android:id="@+id/textViewCharacteristicName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            tools:text="My BLE Device" />
+
+        <TextView
+            android:id="@+id/textViewCharacteristicUuid"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            tools:text="00:11:22:33:FF:EE" />
+    </LinearLayout>
+
+    <!-- show on the right the buttosn to read and subscibe/unsubscribe -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/buttonRead"
+        android:layout_gravity="end|center"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Read"
+        android:textAlignment="textEnd"
+        android:layout_marginStart="8dp"
+        tools:visibility="visible"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/buttonSubscribe"
+        android:layout_gravity="end|center"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Subscribe"
+        android:textAlignment="textEnd"
+        android:layout_marginStart="8dp"
+        tools:visibility="visible"/>
+
+</LinearLayout>

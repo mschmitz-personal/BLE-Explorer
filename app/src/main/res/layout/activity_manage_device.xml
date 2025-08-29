@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ActivityScanForDevices"
+    tools:ignore="HardcodedText" >
+
+    <!-- ......................... -->
+    <!-- App Toolbar               -->
+    <!-- ......................... -->
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/appBarLayout"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:background="?attr/colorPrimary"
+        android:theme="@style/ThemeOverlay.Material3.Dark.ActionBar"
+        >
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            app:title="BLE Explorer"
+            app:titleTextColor="?attr/colorOnPrimary"
+            style="@style/Widget.Material3.Toolbar"
+            />
+
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="70dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:layout_marginBottom="16dp"
+        android:orientation="vertical"
+        tools:ignore="HardcodedText" >
+
+        <!-- ......................... -->
+        <!-- Services                  -->
+        <!-- ......................... -->
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/servicesListLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Services:"
+            android:textAppearance="?attr/textAppearanceSubtitle1"
+            android:textStyle="bold"
+            android:layout_gravity="start"
+            android:visibility="visible"
+            tools:visibility="visible"/>
+
+        <ListView
+            android:id="@+id/servicesListView"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="8dp"
+            android:divider="?android:attr/listDivider"
+            android:dividerHeight="1dp"
+            android:choiceMode="singleChoice"
+            android:scrollbars="vertical"
+            android:fadeScrollbars="false"
+            android:visibility="visible"
+            android:background="#F5F5F5"
+            tools:listitem="@android:layout/simple_list_item_1"
+            tools:visibility="visible" />
+
+
+        <!-- ......................... -->
+        <!-- Characteristics           -->
+        <!-- ......................... -->
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/characteristicsListLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Characteristics:"
+            android:textAppearance="?attr/textAppearanceSubtitle1"
+            android:textStyle="bold"
+            android:layout_gravity="start"
+            android:visibility="visible"
+            tools:visibility="visible"/>
+
+        <ListView
+            android:id="@+id/characteristicsListView"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="8dp"
+            android:divider="?android:attr/listDivider"
+            android:dividerHeight="1dp"
+            android:background="#F5F5F5"
+            android:scrollbars="vertical"
+            android:fadeScrollbars="false"
+            android:visibility="visible"
+            tools:listitem="@android:layout/simple_list_item_1"
+            tools:visibility="visible" />
+
+        <!-- ......................... -->
+        <!-- Data                      -->
+        <!-- ......................... -->
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/dataLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Data:"
+            android:textAppearance="?attr/textAppearanceSubtitle1"
+            android:textStyle="bold"
+            android:layout_gravity="start"
+            android:visibility="visible"
+            tools:visibility="visible"/>
+
+        <ScrollView
+            android:id="@+id/dataScrollView"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"
+            android:background="#F5F5F5"
+            android:fillViewport="true">
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/dataField"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="8dp"
+                android:text=""
+                android:textAppearance="?attr/textAppearanceBody2"
+                android:gravity="top|start"
+                android:scrollbars = "vertical"
+                android:fadeScrollbars="false"
+                android:textIsSelectable="true"/>
+        </ScrollView>
+
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

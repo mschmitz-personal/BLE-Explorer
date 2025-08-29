@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- State when item is selected -->
+    <item android:state_selected="true" android:drawable="@color/selected_item_color" />
+
+    <!-- State when item is pressed (optional, but good for feedback) -->
+    <item android:state_pressed="true" android:drawable="@color/pressed_item_color" />
+
+    <!-- Default, non-selected state -->
+    <item android:drawable="@android:color/transparent" />
+    <!-- Or use: <item android:drawable="@color/default_item_background_color" /> -->
+</selector>
